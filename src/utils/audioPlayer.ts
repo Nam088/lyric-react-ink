@@ -1,4 +1,4 @@
-import { spawn, type ChildProcess } from 'node:child_process';
+import { spawn, spawnSync, type ChildProcess } from 'node:child_process';
 import path from 'node:path';
 import ffmpegPath from 'ffmpeg-static';
 
@@ -23,6 +23,103 @@ export class AudioPlayer {
 
   constructor(filePath: string) {
     this.filePath = path.resolve(filePath);
+  }
+
+  /**
+   * Probes the audio file using ffmpeg to get its actual duration in milliseconds.
+   */
+  static getDurationMs(filePath: string): number {
+    try {
+      const result = spawnSync(ffmpegPath as string, ['-i', filePath], { encoding: 'utf8' });
+      // ffmpeg outputs metadata to stderr
+      const stderr = result.stderr;
+      const durationMatch = stderr.match(/Duration: (\d+):(\d+):(\d+\.\d+)/);
+      
+      if (durationMatch) {
+        const hours = parseInt(durationMatch[1]!, 10);
+        const minutes = parseInt(durationMatch[2]!, 10);
+        const seconds = parseFloat(durationMatch[3]!);
+        
+        return (hours * 3600 + minutes * 60 + seconds) * 1000;
+      }
+    } catch {
+      // ignore
+    }
+    return 0;
+  }
+
+  /**
+   * Scans the audio file and extracts three discrete frequency bands (Bass, Mid, Treble)
+   * using FFmpeg filters. Returns an object with normalized amplitude arrays.
+   */
+  static async getSpectrumData(filePath: string): Promise<{ bass: number[], mid: number[], treble: number[] }> {
+    return new Promise((resolve) => {
+      const proc = spawn(ffmpegPath as string, [
+        '-i', filePath,
+        '-filter_complex', '[0:a]asplit=3[l][m][h];[l]lowpass=f=250[low];[m]bandpass=f=1000:width_type=h:w=1000[mid];[h]highpass=f=4000[high];[low][mid][high]amerge=3[out]',
+        '-map', '[out]',
+        '-f', 's16le', // 16-bit signed PCM (more accurate)
+        '-ac', '3',    // 3 channels (Bass, Mid, Treble)
+        '-ar', '1000',  // 1000Hz sampling
+        '-loglevel', 'quiet',
+        '-'
+      ]);
+
+      const chunks: Buffer[] = [];
+      proc.stdout.on('data', (d) => chunks.push(d));
+      
+      proc.on('close', () => {
+        const buffer = Buffer.concat(chunks);
+        // s16le has 2 bytes per sample. 3 channels = 6 bytes per "frame"
+        const frameSize = 6;
+        const frames = buffer.length / frameSize;
+        
+        const bassPre: number[] = [];
+        const midPre: number[] = [];
+        const treblePre: number[] = [];
+        
+        let bMax = 0, mMax = 0, tMax = 0;
+
+        // Down-sample to ~20Hz (every 50 frames)
+        const samplesPerPoint = 50;
+
+        for (let i = 0; i < frames; i += samplesPerPoint) {
+            let bPeak = 0, mPeak = 0, tPeak = 0;
+            const end = Math.min(i + samplesPerPoint, frames);
+            
+            for (let j = i; j < end; j++) {
+                const off = j * frameSize;
+                // Read 16-bit signed ints
+                const b = Math.abs(buffer.readInt16LE(off));
+                const m = Math.abs(buffer.readInt16LE(off + 2));
+                const t = Math.abs(buffer.readInt16LE(off + 4));
+                
+                if (b > bPeak) bPeak = b;
+                if (m > mPeak) mPeak = m;
+                if (t > tPeak) tPeak = t;
+            }
+            
+            bassPre.push(bPeak);
+            midPre.push(mPeak);
+            treblePre.push(tPeak);
+
+            if (bPeak > bMax) bMax = bPeak;
+            if (mPeak > mMax) mMax = mPeak;
+            if (tPeak > tMax) tMax = tPeak;
+        }
+
+        // Normalize each band independently for visual consistency
+        const normalize = (arr: number[], max: number) => arr.map(v => Math.min(1, v / (max || 1)));
+
+        resolve({
+          bass: normalize(bassPre, bMax),
+          mid: normalize(midPre, mMax),
+          treble: normalize(treblePre, tMax)
+        });
+      });
+
+      proc.on('error', () => resolve({ bass: [], mid: [], treble: [] }));
+    });
   }
 
   get isPlaying() {

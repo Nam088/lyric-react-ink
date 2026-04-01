@@ -22,7 +22,7 @@ const CHAR_RENDER_INTERVAL = 30; // ms – smooth character-level fill (~33 fps)
  *   - Idle when nothing is happening (no wasted renders).
  *   - Buttery character-fill animation during active singing.
  */
-export function useKaraokePlayer(sentences: Sentence[], initialTime = 20000) {
+export function useKaraokePlayer(sentences: Sentence[], initialTime = 0, forcedMaxTime?: number) {
   // Wall-clock anchor
   const startedAtRef = useRef<number | null>(null);
   const offsetRef = useRef(initialTime);
@@ -30,18 +30,29 @@ export function useKaraokePlayer(sentences: Sentence[], initialTime = 20000) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(initialTime);
 
-  // Pre-compute sorted timeline (all unique start/end timestamps)
+  // Pre-compute sorted timeline and max duration
   const timelineRef = useRef<number[]>([]);
+  const maxTimeRef = useRef<number>(0);
+  
   useEffect(() => {
     const set = new Set<number>();
+    let max = 0;
     for (const s of sentences) {
       for (const w of s.words) {
         set.add(w.startTime);
         set.add(w.endTime);
+        if (w.endTime > max) max = w.endTime;
       }
     }
     timelineRef.current = [...set].sort((a, b) => a - b);
-  }, [sentences]);
+    
+    // Use the forced duration if provided, otherwise lyric-based duration
+    if (forcedMaxTime && forcedMaxTime > 0) {
+      maxTimeRef.current = forcedMaxTime;
+    } else {
+      maxTimeRef.current = max + 2000; 
+    }
+  }, [sentences, forcedMaxTime]);
 
   // Get the true playback time without depending on React state
   const getRealTime = useCallback(() => {
@@ -85,9 +96,15 @@ export function useKaraokePlayer(sentences: Sentence[], initialTime = 20000) {
       if (cancelled) return;
 
       const now = getRealTime();
-      setCurrentTime(now);
+      
+      // ── Auto-stop at song end ──
+      if (now >= maxTimeRef.current) {
+        setCurrentTime(maxTimeRef.current);
+        setIsPlaying(false);
+        return;
+      }
 
-      // Are we inside an active word right now?
+      setCurrentTime(now);
 
       // Always tick quickly (30ms) to ensure smooth animations (like fade) work
       // even in gaps between active words or sentences.
@@ -119,7 +136,8 @@ export function useKaraokePlayer(sentences: Sentence[], initialTime = 20000) {
 
   const seek = useCallback(
     (delta: number) => {
-      const newTime = Math.max(0, getRealTime() + delta);
+      const now = getRealTime();
+      const newTime = Math.max(0, Math.min(maxTimeRef.current, now + delta));
       offsetRef.current = newTime;
 
       if (startedAtRef.current !== null) {
@@ -127,7 +145,7 @@ export function useKaraokePlayer(sentences: Sentence[], initialTime = 20000) {
       }
       setCurrentTime(newTime);
 
-      // Restart scheduling loop
+      // Restart scheduling loop if we were playing
       if (startedAtRef.current !== null) {
         setIsPlaying(false);
         queueMicrotask(() => setIsPlaying(true));
@@ -138,7 +156,7 @@ export function useKaraokePlayer(sentences: Sentence[], initialTime = 20000) {
 
   const seekTo = useCallback(
     (timeMs: number) => {
-      const newTime = Math.max(0, timeMs);
+      const newTime = Math.max(0, Math.min(maxTimeRef.current, timeMs));
       offsetRef.current = newTime;
 
       if (startedAtRef.current !== null) {

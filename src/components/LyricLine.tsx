@@ -8,6 +8,7 @@ import {
   SYMBOLS, 
   STRINGS 
 } from '../constants';
+import { Wave } from 'ink-motion';
 
 interface LyricLineProps {
   sentence: Sentence;
@@ -141,10 +142,6 @@ export function LyricLine({ sentence, currentTime, status, distance, isGapActive
 
           // ── Active line: Special handling for Gap ──
           if (isGap) {
-            // Blink effect: toggle between Green and a dimmed version every Xms
-            const isBlinked = Math.floor(currentTime / TIMINGS.GAP_BLINK_INTERVAL) % 2 === 0;
-            const blinkColor = isBlinked ? BASE_GREEN : fadeColor(BASE_GREEN, 0.4);
-            
             // Alternating pattern for musical notes every Xms
             const isAltPattern = Math.floor(currentTime / TIMINGS.GAP_PATTERN_INTERVAL) % 2 === 0;
             const gapPattern = isAltPattern 
@@ -152,9 +149,11 @@ export function LyricLine({ sentence, currentTime, status, distance, isGapActive
               : STRINGS.GAP_ALT_TEXT;
 
             return (
-              <Text key={i} color={blinkColor} bold>
-                {gapPattern}{' '}
-              </Text>
+              <Box key={i} marginX={1}>
+                <Wave colors={[BASE_GREEN, COLORS.KEYBINDS_HIGHLIGHT]} type="brightness" amplitude={0.8} frequency={4} speed={1.2}>
+                  {gapPattern}
+                </Wave>
+              </Box>
             );
           }
 

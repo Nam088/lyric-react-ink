@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Box, Text, useApp, useInput } from 'ink';
 
 import { LyricLine } from './components/LyricLine';
+import { Spectrum } from './components/Spectrum';
 import { useKaraokePlayer } from './hooks/useKaraokePlayer';
 import type { RootLyricJson, Sentence } from './types';
 import { AudioPlayer } from './utils/audioPlayer';
@@ -15,6 +16,7 @@ import {
   PATHS, 
   LAYOUT 
 } from './constants';
+import { Shimmer, Flash } from 'ink-motion';
 
 /**
  * Injects "musical note" sentences into gaps between lyrics.
@@ -118,6 +120,9 @@ function resolveAudioPath(songName: string): string {
 // Audio file path resolved intelligently
 const audioPath = resolveAudioPath(STRINGS.SONG_NAME);
 
+// Get real audio duration for precise bounding
+const audioDuration = AudioPlayer.getDurationMs(audioPath);
+
 // Convert timestamp (ms) to MM:SS string for timeline
 function formatTimeShort(ms: number) {
   const mins = Math.floor(ms / 60000);
@@ -188,24 +193,14 @@ function IndependentFooterTimeline({
   const filledLength = Math.floor(progress * effectiveBarWidth);
   const emptyLength = effectiveBarWidth - filledLength;
 
-  // Build gradient bar — Cyan → Magenta
-  const filledElements = [];
-  for (let i = 0; i < filledLength; i++) {
-    const ratio = i / effectiveBarWidth;
-    const r = Math.floor(ratio * 255);
-    const g = Math.floor((1 - ratio) * 255);
-    const b = 255;
-    const hexColor = `#${r.toString(16).padStart(2, '0')}${g.toString(16).padStart(2, '0')}${b.toString(16).padStart(2, '0')}`;
-    filledElements.push(<Text key={i} color={hexColor}>━</Text>);
-  }
-
+  const filledStr = SYMBOLS.TIMELINE_FILLED.repeat(filledLength);
   const emptyStr = SYMBOLS.TIMELINE_EMPTY.repeat(emptyLength);
 
   return (
     <Box flexDirection="row" alignItems="center" justifyContent="center">
       <Text color={COLORS.TIMELINE_ELAPSED}>{formatTimeShort(displayTime)}</Text>
       <Text color={COLORS.TIMELINE_REMAINING}>{' ╶'}</Text>
-      <Box>{filledElements}</Box>
+      <Text color={COLORS.TIMELINE_ELAPSED}>{filledStr}</Text>
       <Text color={Math.floor(Date.now() / 600) % 2 === 0 ? COLORS.KEYBINDS_HIGHLIGHT : COLORS.TIMELINE_ELAPSED} bold>{SYMBOLS.TIMELINE_MARKER}</Text>
       <Text color={COLORS.TIMELINE_REMAINING}>{emptyStr}</Text>
       <Text color={COLORS.TIMELINE_REMAINING}>{'╴ '}</Text>
@@ -252,17 +247,37 @@ function ScrollingTicker({ title, currentTime, width }: { title: string; current
 
 // ─── Main App ──────────────────────────────────────────────────────────
 export default function App() {
-  const { currentTime, isPlaying, play, pause, seekTo } = useKaraokePlayer(sentences, 0);
+  const { currentTime, isPlaying, play, pause, seekTo } = useKaraokePlayer(sentences, 0, audioDuration);
   const audioRef = useRef<AudioPlayer | null>(null);
   const { exit } = useApp();
   const SONG_NAME = STRINGS.SONG_NAME;
 
+  const [showKeybinds, setShowKeybinds] = useState(true);
+  const [spectrumData, setSpectrumData] = useState<{ bass: number[], mid: number[], treble: number[] }>({ bass: [], mid: [], treble: [] });
+  const [isAnalysing, setIsAnalysing] = useState(false);
+
+  useEffect(() => {
+    async function loadWaveData() {
+      if (audioPath) {
+        setIsAnalysing(true);
+        const data = await AudioPlayer.getSpectrumData(audioPath);
+        setSpectrumData(data);
+        setIsAnalysing(false);
+      }
+    }
+    loadWaveData();
+  }, []);
+
   const totalDuration = useMemo(() => {
+    // If audio duration is found, it's the source of truth
+    if (audioDuration > 0) return audioDuration;
+    
+    // Fallback to lyrics duration
     if (sentences.length === 0) return 0;
     const lastSentence = sentences[sentences.length - 1];
     if (!lastSentence || lastSentence.words.length === 0) return 0;
-    return lastSentence.words[lastSentence.words.length - 1].endTime + 5000;
-  }, []);
+    return lastSentence.words[lastSentence.words.length - 1].endTime + 2000;
+  }, [sentences]);
 
   useEffect(() => {
     audioRef.current = new AudioPlayer(audioPath);
@@ -276,6 +291,10 @@ export default function App() {
   const wasPlayingRef = useRef<boolean>(false);
 
   useInput((input, key) => {
+    if (input === 'h' || input === 'H') {
+      setShowKeybinds(prev => !prev);
+    }
+
     if (input === ' ') {
       if (seekTimeoutRef.current) {
         clearTimeout(seekTimeoutRef.current);
@@ -415,10 +434,30 @@ export default function App() {
       >
         {/* ─── Header ─── */}
         <Box justifyContent="space-between" width="100%" marginBottom={0}>
-          <Text bold color={COLORS.HEADER_KARAOKE}>{STRINGS.APP_NAME}</Text>
+          <Shimmer colors={[COLORS.HEADER_KARAOKE, COLORS.KEYBINDS_HIGHLIGHT, COLORS.HEADER_KARAOKE]} speed={0.8}>
+            {STRINGS.APP_NAME}
+          </Shimmer>
+          {/* Small Top Keybinds */}
+          {showKeybinds && (
+            <Box marginLeft={2}>
+              <Text color={COLORS.KEYBINDS_DIM} dimColor>
+                <Text color={COLORS.KEYBINDS_HIGHLIGHT}>[Space]</Text> Play
+                {' '}
+                <Text color={COLORS.KEYBINDS_HIGHLIGHT}>[←][→]</Text> ±5s
+                {' '}
+                <Text color={COLORS.KEYBINDS_HIGHLIGHT}>[H]</Text> Toggle
+                {' '}
+                <Text color={COLORS.KEYBINDS_HIGHLIGHT}>[Q]</Text> Quit
+              </Text>
+            </Box>
+          )}
           <Box>
             {isPlaying ? (
-              <Text color={Math.floor(Date.now() / TIMINGS.LIVE_BLINK_INTERVAL) % 2 === 0 ? COLORS.LIVE_INDICATOR : COLORS.TIMELINE_REMAINING} bold>{STRINGS.LIVE_LABEL}</Text>
+              <Box>
+                <Flash color={COLORS.LIVE_INDICATOR} duration={800}>
+                  {STRINGS.LIVE_LABEL}
+                </Flash>
+              </Box>
             ) : (
               <Text color={COLORS.PAUSED_INDICATOR}>{STRINGS.PAUSED_LABEL}</Text>
             )}
@@ -436,36 +475,48 @@ export default function App() {
           width="100%"
           marginY={1}
         >
-          {visibleSentences.map((sentence, idx) => {
-            const globalIdx = startIdx + idx;
-            const key = `lyric-${globalIdx}`;
+          {(() => {
+            let foundFutureGap = false;
+            return visibleSentences.map((sentence, idx) => {
+              const globalIdx = startIdx + idx;
+              const key = `lyric-${globalIdx}`;
 
-            if (sentence === null) {
+              // Determine if we should hide this line because there's a gap before it (in the future)
+              // We only hide lines that are AFTER the active line AND after a detected future gap.
+              const isFuture = globalIdx > activeIndex;
+              if (isFuture && sentence?.isGap) {
+                foundFutureGap = true;
+              }
+              const isAfterFutureGap = foundFutureGap && isFuture && !sentence?.isGap;
+              
+              // If it's a null sentence (outside the song boundary) or blocked by a future gap, render empty space
+              if (sentence === null || isAfterFutureGap) {
+                return (
+                  <Box key={key} flexDirection="row" marginBottom={1}>
+                    <Text>{' '}</Text>
+                  </Box>
+                );
+              }
+
+              let status: 'past' | 'active' | 'future' = 'future';
+              if (globalIdx < activeIndex) status = 'past';
+              else if (globalIdx === activeIndex) status = 'active';
+
+              const isCurrentGapActive = !!sentences[activeIndex]?.isGap;
+              const distance = Math.abs(globalIdx - activeIndexFloat);
+
               return (
-                <Box key={key} flexDirection="row" marginBottom={1}>
-                  <Text>{' '}</Text>
-                </Box>
+                <LyricLine
+                  key={key}
+                  sentence={sentence}
+                  currentTime={currentTime}
+                  status={status}
+                  distance={distance}
+                  isGapActive={isCurrentGapActive}
+                />
               );
-            }
-
-            let status: 'past' | 'active' | 'future' = 'future';
-            if (globalIdx < activeIndex) status = 'past';
-            else if (globalIdx === activeIndex) status = 'active';
-
-            const isGapActive = !!sentences[activeIndex]?.isGap;
-            const distance = Math.abs(globalIdx - activeIndexFloat);
-
-            return (
-              <LyricLine
-                key={key}
-                sentence={sentence}
-                currentTime={currentTime}
-                status={status}
-                distance={distance}
-                isGapActive={isGapActive}
-              />
-            );
-          })}
+            });
+          })()}
         </Box>
 
         <Separator width={innerWidth} />
@@ -478,56 +529,56 @@ export default function App() {
           marginTop={0}
           paddingTop={0}
         >
-        {/* ─── Footer: Unified Action Bar (Timeline + Controls) ─── */}
-        <Box
-          flexDirection="column"
-          alignItems="center"
-          width={innerWidth}
-          backgroundColor={COLORS.ACTION_BAR_BG}
-          paddingY={1}
-          paddingX={2}
-          marginY={1}
-        >
-          {/* Timeline inside the bar */}
-          <IndependentFooterTimeline
-            audioRef={audioRef}
-            fallbackTime={currentTime}
-            totalDuration={totalDuration}
-            barWidth={Math.floor(innerWidth * LAYOUT.TIMELINE_WIDTH_RATIO)}
-          />
+          {/* ─── Footer: Unified Action Bar (Ticker + Spectrum + Timeline + Controls) ─── */}
+          <Box
+            flexDirection="column"
+            alignItems="center"
+            width={innerWidth}
+            backgroundColor={COLORS.ACTION_BAR_BG}
+            paddingTop={0.5}
+            paddingBottom={1.5}
+            paddingX={2}
+            marginTop={0.5}
+          >
+            {/* News Style Ticker Integrated Here */}
+            <Box marginY={0.25}>
+              <ScrollingTicker title={SONG_NAME} currentTime={currentTime} width={Math.floor(innerWidth * LAYOUT.TICKER_WIDTH_RATIO)} />
+            </Box>
 
-          {/* Playback controls inside the bar */}
-          <Box marginTop={1} justifyContent="center" width="100%">
-            <Text bold>
-              <Text color={COLORS.TIMELINE_REMAINING}>  ⏮   </Text>
-              {isPlaying ? (
-                <Text color={COLORS.LIVE_INDICATOR}>   ⏸   </Text>
+            {/* Audio Waveform Visualizer */}
+            <Box height={3} width="100%" justifyContent="center">
+              {isAnalysing ? (
+                <Text color={COLORS.TIMELINE_REMAINING} dimColor>Analyzing Audio Waves...</Text>
               ) : (
-                <Text color={COLORS.PAUSED_INDICATOR}>   ▶   </Text>
+                <Spectrum 
+                  spectrumData={spectrumData} 
+                  currentTime={currentTime} 
+                  width={Math.floor(innerWidth * 0.9)} 
+                  height={3}
+                />
               )}
-              <Text color={COLORS.TIMELINE_REMAINING}>   ⏭  </Text>
-            </Text>
-          </Box>
-        </Box>
+            </Box>
 
-          <Separator width={innerWidth} char={SYMBOLS.SEPARATOR_DASHED} color={COLORS.TIMELINE_REMAINING} />
+            {/* Timeline inside the bar */}
+            <IndependentFooterTimeline
+              audioRef={audioRef}
+              fallbackTime={currentTime}
+              totalDuration={totalDuration}
+              barWidth={Math.floor(innerWidth * LAYOUT.TIMELINE_WIDTH_RATIO)}
+            />
 
-          {/* News Style Scrolling Song Title Ticker */}
-          <Box marginY={1}>
-            <ScrollingTicker title={SONG_NAME} currentTime={currentTime} width={Math.floor(innerWidth * LAYOUT.TICKER_WIDTH_RATIO)} />
-          </Box>
-
-          <Separator width={innerWidth} char={SYMBOLS.SEPARATOR_DASHED} color={COLORS.TIMELINE_REMAINING} />
-
-          {/* Keybinds */}
-          <Box marginTop={1}>
-            <Text color={COLORS.KEYBINDS_DIM} dimColor>
-              <Text color={COLORS.KEYBINDS_HIGHLIGHT} bold>[Space]</Text>{' '}Play/Pause
-              {'   '}
-              <Text color={COLORS.KEYBINDS_HIGHLIGHT} bold>[←][→]</Text>{' '}±5s
-              {'   '}
-              <Text color={COLORS.KEYBINDS_HIGHLIGHT} bold>[Q]</Text>{' '}Quit
-            </Text>
+            {/* Playback controls inside the bar */}
+            <Box marginTop={0.5} justifyContent="center" width="100%">
+              <Text bold>
+                <Text color={COLORS.TIMELINE_REMAINING}>  ⏮   </Text>
+                {isPlaying ? (
+                  <Text color={COLORS.LIVE_INDICATOR}>   ⏸   </Text>
+                ) : (
+                  <Text color={COLORS.PAUSED_INDICATOR}>   ▶   </Text>
+                )}
+                <Text color={COLORS.TIMELINE_REMAINING}>   ⏭  </Text>
+              </Text>
+            </Box>
           </Box>
         </Box>
       </Box>
