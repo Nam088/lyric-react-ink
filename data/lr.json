@@ -1,0 +1,2351 @@
+{
+    "err": 0,
+    "msg": "Success",
+    "data": {
+        "enabledVideoBG": true,
+        "sentences": [
+            {
+                "words": [
+                    {
+                        "startTime": 33280,
+                        "endTime": 33780,
+                        "data": "Gặp"
+                    },
+                    {
+                        "startTime": 33780,
+                        "endTime": 34310,
+                        "data": "em"
+                    },
+                    {
+                        "startTime": 34310,
+                        "endTime": 34310,
+                        "data": "trong"
+                    },
+                    {
+                        "startTime": 34310,
+                        "endTime": 34850,
+                        "data": "những"
+                    },
+                    {
+                        "startTime": 34850,
+                        "endTime": 35380,
+                        "data": "người"
+                    },
+                    {
+                        "startTime": 35380,
+                        "endTime": 35910,
+                        "data": "bạn"
+                    },
+                    {
+                        "startTime": 35910,
+                        "endTime": 35910,
+                        "data": "thân"
+                    },
+                    {
+                        "startTime": 35910,
+                        "endTime": 36450,
+                        "data": "quen"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 36450,
+                        "endTime": 36960,
+                        "data": "Một"
+                    },
+                    {
+                        "startTime": 36960,
+                        "endTime": 37500,
+                        "data": "ngày"
+                    },
+                    {
+                        "startTime": 37500,
+                        "endTime": 37500,
+                        "data": "mùa"
+                    },
+                    {
+                        "startTime": 37500,
+                        "endTime": 39650,
+                        "data": "đông"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 39650,
+                        "endTime": 39650,
+                        "data": "Nhiều"
+                    },
+                    {
+                        "startTime": 39650,
+                        "endTime": 40160,
+                        "data": "năm"
+                    },
+                    {
+                        "startTime": 40160,
+                        "endTime": 40720,
+                        "data": "xa"
+                    },
+                    {
+                        "startTime": 40720,
+                        "endTime": 40720,
+                        "data": "cách"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 40720,
+                        "endTime": 41220,
+                        "data": "Kể"
+                    },
+                    {
+                        "startTime": 41220,
+                        "endTime": 41750,
+                        "data": "từ"
+                    },
+                    {
+                        "startTime": 41750,
+                        "endTime": 41750,
+                        "data": "lúc"
+                    },
+                    {
+                        "startTime": 41750,
+                        "endTime": 42290,
+                        "data": "ấy"
+                    },
+                    {
+                        "startTime": 42290,
+                        "endTime": 42820,
+                        "data": "chẳng"
+                    },
+                    {
+                        "startTime": 42820,
+                        "endTime": 43350,
+                        "data": "còn"
+                    },
+                    {
+                        "startTime": 43350,
+                        "endTime": 43890,
+                        "data": "chờ"
+                    },
+                    {
+                        "startTime": 43890,
+                        "endTime": 44940,
+                        "data": "mong"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 44940,
+                        "endTime": 45490,
+                        "data": "Và"
+                    },
+                    {
+                        "startTime": 45490,
+                        "endTime": 46000,
+                        "data": "thời"
+                    },
+                    {
+                        "startTime": 46000,
+                        "endTime": 46540,
+                        "data": "gian"
+                    },
+                    {
+                        "startTime": 46540,
+                        "endTime": 47070,
+                        "data": "đã"
+                    },
+                    {
+                        "startTime": 47070,
+                        "endTime": 47070,
+                        "data": "nhuộm"
+                    },
+                    {
+                        "startTime": 47070,
+                        "endTime": 47590,
+                        "data": "màu"
+                    },
+                    {
+                        "startTime": 47590,
+                        "endTime": 48130,
+                        "data": "chính"
+                    },
+                    {
+                        "startTime": 48130,
+                        "endTime": 48130,
+                        "data": "ta"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 48130,
+                        "endTime": 48660,
+                        "data": "Nên"
+                    },
+                    {
+                        "startTime": 48660,
+                        "endTime": 49180,
+                        "data": "giờ"
+                    },
+                    {
+                        "startTime": 49180,
+                        "endTime": 49730,
+                        "data": "mình"
+                    },
+                    {
+                        "startTime": 49730,
+                        "endTime": 50250,
+                        "data": "khác"
+                    },
+                    {
+                        "startTime": 50250,
+                        "endTime": 51320,
+                        "data": "xưa"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 51320,
+                        "endTime": 51880,
+                        "data": "Đôi"
+                    },
+                    {
+                        "startTime": 51880,
+                        "endTime": 52400,
+                        "data": "nếp"
+                    },
+                    {
+                        "startTime": 52400,
+                        "endTime": 52920,
+                        "data": "nhăn"
+                    },
+                    {
+                        "startTime": 52920,
+                        "endTime": 53450,
+                        "data": "đầu"
+                    },
+                    {
+                        "startTime": 53450,
+                        "endTime": 55570,
+                        "data": "mùa"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 55570,
+                        "endTime": 56630,
+                        "data": "Giờ"
+                    },
+                    {
+                        "startTime": 56630,
+                        "endTime": 57700,
+                        "data": "thôi"
+                    },
+                    {
+                        "startTime": 57700,
+                        "endTime": 58230,
+                        "data": "xao"
+                    },
+                    {
+                        "startTime": 58230,
+                        "endTime": 58760,
+                        "data": "xuyến"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 58760,
+                        "endTime": 59290,
+                        "data": "Nhưng"
+                    },
+                    {
+                        "startTime": 59290,
+                        "endTime": 59830,
+                        "data": "còn"
+                    },
+                    {
+                        "startTime": 59830,
+                        "endTime": 59830,
+                        "data": "bâng"
+                    },
+                    {
+                        "startTime": 59830,
+                        "endTime": 60340,
+                        "data": "khuâng"
+                    },
+                    {
+                        "startTime": 60340,
+                        "endTime": 60880,
+                        "data": "như"
+                    },
+                    {
+                        "startTime": 60880,
+                        "endTime": 61410,
+                        "data": "chuyện"
+                    },
+                    {
+                        "startTime": 61410,
+                        "endTime": 61930,
+                        "data": "vừa"
+                    },
+                    {
+                        "startTime": 61930,
+                        "endTime": 63540,
+                        "data": "qua"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 63540,
+                        "endTime": 64060,
+                        "data": "Chuyện"
+                    },
+                    {
+                        "startTime": 64060,
+                        "endTime": 64600,
+                        "data": "thời"
+                    },
+                    {
+                        "startTime": 64600,
+                        "endTime": 64600,
+                        "data": "thương"
+                    },
+                    {
+                        "startTime": 64600,
+                        "endTime": 65140,
+                        "data": "mến"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 65140,
+                        "endTime": 65660,
+                        "data": "Chỉ"
+                    },
+                    {
+                        "startTime": 65660,
+                        "endTime": 65660,
+                        "data": "bằng"
+                    },
+                    {
+                        "startTime": 65660,
+                        "endTime": 66190,
+                        "data": "đan"
+                    },
+                    {
+                        "startTime": 66190,
+                        "endTime": 66730,
+                        "data": "tay"
+                    },
+                    {
+                        "startTime": 66730,
+                        "endTime": 67270,
+                        "data": "hôn"
+                    },
+                    {
+                        "startTime": 67270,
+                        "endTime": 67810,
+                        "data": "vội"
+                    },
+                    {
+                        "startTime": 67810,
+                        "endTime": 68340,
+                        "data": "vài"
+                    },
+                    {
+                        "startTime": 68340,
+                        "endTime": 69370,
+                        "data": "giây"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 69370,
+                        "endTime": 69900,
+                        "data": "Và"
+                    },
+                    {
+                        "startTime": 69900,
+                        "endTime": 70440,
+                        "data": "dù"
+                    },
+                    {
+                        "startTime": 70440,
+                        "endTime": 70970,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 70970,
+                        "endTime": 70970,
+                        "data": "cũng"
+                    },
+                    {
+                        "startTime": 70970,
+                        "endTime": 71510,
+                        "data": "có"
+                    },
+                    {
+                        "startTime": 71510,
+                        "endTime": 72050,
+                        "data": "niềm"
+                    },
+                    {
+                        "startTime": 72050,
+                        "endTime": 72570,
+                        "data": "chưa"
+                    },
+                    {
+                        "startTime": 72570,
+                        "endTime": 72570,
+                        "data": "vui"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 72570,
+                        "endTime": 73130,
+                        "data": "Mất"
+                    },
+                    {
+                        "startTime": 73130,
+                        "endTime": 73630,
+                        "data": "ngàn"
+                    },
+                    {
+                        "startTime": 73630,
+                        "endTime": 74170,
+                        "data": "ngày"
+                    },
+                    {
+                        "startTime": 74170,
+                        "endTime": 74690,
+                        "data": "để"
+                    },
+                    {
+                        "startTime": 74690,
+                        "endTime": 76280,
+                        "data": "vui"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 76280,
+                        "endTime": 76820,
+                        "data": "Nhưng"
+                    },
+                    {
+                        "startTime": 76820,
+                        "endTime": 77350,
+                        "data": "đã"
+                    },
+                    {
+                        "startTime": 77350,
+                        "endTime": 77350,
+                        "data": "qua"
+                    },
+                    {
+                        "startTime": 77350,
+                        "endTime": 77880,
+                        "data": "cả"
+                    },
+                    {
+                        "startTime": 77880,
+                        "endTime": 78940,
+                        "data": "rồi"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 78940,
+                        "endTime": 79480,
+                        "data": "Khi"
+                    },
+                    {
+                        "startTime": 79480,
+                        "endTime": 80020,
+                        "data": "vui"
+                    },
+                    {
+                        "startTime": 80020,
+                        "endTime": 80550,
+                        "data": "hãy"
+                    },
+                    {
+                        "startTime": 80550,
+                        "endTime": 83550,
+                        "data": "nhớ"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 84070,
+                        "endTime": 84600,
+                        "data": "Tình"
+                    },
+                    {
+                        "startTime": 84600,
+                        "endTime": 85130,
+                        "data": "buồn"
+                    },
+                    {
+                        "startTime": 85130,
+                        "endTime": 85670,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 85670,
+                        "endTime": 86210,
+                        "data": "phải"
+                    },
+                    {
+                        "startTime": 86210,
+                        "endTime": 86730,
+                        "data": "lúc"
+                    },
+                    {
+                        "startTime": 86730,
+                        "endTime": 87270,
+                        "data": "nào"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 87270,
+                        "endTime": 87270,
+                        "data": "Cũng"
+                    },
+                    {
+                        "startTime": 87270,
+                        "endTime": 87810,
+                        "data": "chỉ"
+                    },
+                    {
+                        "startTime": 87810,
+                        "endTime": 88330,
+                        "data": "để"
+                    },
+                    {
+                        "startTime": 88330,
+                        "endTime": 88880,
+                        "data": "quên"
+                    },
+                    {
+                        "startTime": 88880,
+                        "endTime": 90480,
+                        "data": "đi"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 90480,
+                        "endTime": 90980,
+                        "data": "Tình"
+                    },
+                    {
+                        "startTime": 90980,
+                        "endTime": 91510,
+                        "data": "buồn"
+                    },
+                    {
+                        "startTime": 91510,
+                        "endTime": 92040,
+                        "data": "lưu"
+                    },
+                    {
+                        "startTime": 92040,
+                        "endTime": 92040,
+                        "data": "giữ"
+                    },
+                    {
+                        "startTime": 92040,
+                        "endTime": 92580,
+                        "data": "bao"
+                    },
+                    {
+                        "startTime": 92580,
+                        "endTime": 93110,
+                        "data": "nhiêu"
+                    },
+                    {
+                        "startTime": 93110,
+                        "endTime": 93650,
+                        "data": "mộng"
+                    },
+                    {
+                        "startTime": 93650,
+                        "endTime": 94180,
+                        "data": "mơ"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 94180,
+                        "endTime": 94180,
+                        "data": "Lúc"
+                    },
+                    {
+                        "startTime": 94180,
+                        "endTime": 94700,
+                        "data": "xuân"
+                    },
+                    {
+                        "startTime": 94700,
+                        "endTime": 96290,
+                        "data": "thì"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 96290,
+                        "endTime": 96820,
+                        "data": "Tại"
+                    },
+                    {
+                        "startTime": 96820,
+                        "endTime": 97360,
+                        "data": "mưa"
+                    },
+                    {
+                        "startTime": 97360,
+                        "endTime": 97920,
+                        "data": "tại"
+                    },
+                    {
+                        "startTime": 97920,
+                        "endTime": 98420,
+                        "data": "nắng"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 98420,
+                        "endTime": 98950,
+                        "data": "Hay"
+                    },
+                    {
+                        "startTime": 98950,
+                        "endTime": 98950,
+                        "data": "muôn"
+                    },
+                    {
+                        "startTime": 98950,
+                        "endTime": 99490,
+                        "data": "niềm"
+                    },
+                    {
+                        "startTime": 99490,
+                        "endTime": 100020,
+                        "data": "thương"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 100020,
+                        "endTime": 100550,
+                        "data": "Đã"
+                    },
+                    {
+                        "startTime": 100550,
+                        "endTime": 101090,
+                        "data": "vấn"
+                    },
+                    {
+                        "startTime": 101090,
+                        "endTime": 101610,
+                        "data": "vương"
+                    },
+                    {
+                        "startTime": 101610,
+                        "endTime": 102160,
+                        "data": "rồi"
+                    },
+                    {
+                        "startTime": 102160,
+                        "endTime": 102160,
+                        "data": "như"
+                    },
+                    {
+                        "startTime": 102160,
+                        "endTime": 103220,
+                        "data": "sương"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 103220,
+                        "endTime": 103220,
+                        "data": "Một"
+                    },
+                    {
+                        "startTime": 103220,
+                        "endTime": 103760,
+                        "data": "thời"
+                    },
+                    {
+                        "startTime": 103760,
+                        "endTime": 104820,
+                        "data": "mãi"
+                    },
+                    {
+                        "startTime": 104820,
+                        "endTime": 107820,
+                        "data": "xa"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 107990,
+                        "endTime": 108520,
+                        "data": "Để"
+                    },
+                    {
+                        "startTime": 108520,
+                        "endTime": 109060,
+                        "data": "rồi"
+                    },
+                    {
+                        "startTime": 109060,
+                        "endTime": 109590,
+                        "data": "nghĩ"
+                    },
+                    {
+                        "startTime": 109590,
+                        "endTime": 110100,
+                        "data": "đến"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 110100,
+                        "endTime": 110630,
+                        "data": "Ta"
+                    },
+                    {
+                        "startTime": 110630,
+                        "endTime": 111160,
+                        "data": "đau"
+                    },
+                    {
+                        "startTime": 111160,
+                        "endTime": 111700,
+                        "data": "nhẹ"
+                    },
+                    {
+                        "startTime": 111700,
+                        "endTime": 112230,
+                        "data": "tênh"
+                    },
+                    {
+                        "startTime": 112230,
+                        "endTime": 112230,
+                        "data": "giữa"
+                    },
+                    {
+                        "startTime": 112230,
+                        "endTime": 113300,
+                        "data": "trái"
+                    },
+                    {
+                        "startTime": 113300,
+                        "endTime": 114890,
+                        "data": "tim"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 114890,
+                        "endTime": 115430,
+                        "data": "Nụ"
+                    },
+                    {
+                        "startTime": 115430,
+                        "endTime": 115960,
+                        "data": "cười"
+                    },
+                    {
+                        "startTime": 115960,
+                        "endTime": 115960,
+                        "data": "nước"
+                    },
+                    {
+                        "startTime": 115960,
+                        "endTime": 116510,
+                        "data": "mắt"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 116510,
+                        "endTime": 117030,
+                        "data": "Sau"
+                    },
+                    {
+                        "startTime": 117030,
+                        "endTime": 117570,
+                        "data": "những"
+                    },
+                    {
+                        "startTime": 117570,
+                        "endTime": 117570,
+                        "data": "bão"
+                    },
+                    {
+                        "startTime": 117570,
+                        "endTime": 118070,
+                        "data": "giông"
+                    },
+                    {
+                        "startTime": 118070,
+                        "endTime": 118630,
+                        "data": "đã"
+                    },
+                    {
+                        "startTime": 118630,
+                        "endTime": 119670,
+                        "data": "ngủ"
+                    },
+                    {
+                        "startTime": 119670,
+                        "endTime": 120730,
+                        "data": "yên"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 120730,
+                        "endTime": 121270,
+                        "data": "Và"
+                    },
+                    {
+                        "startTime": 121270,
+                        "endTime": 121800,
+                        "data": "nhìn"
+                    },
+                    {
+                        "startTime": 121800,
+                        "endTime": 122330,
+                        "data": "lại"
+                    },
+                    {
+                        "startTime": 122330,
+                        "endTime": 122870,
+                        "data": "xem"
+                    },
+                    {
+                        "startTime": 122870,
+                        "endTime": 123190,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 123190,
+                        "endTime": 123190,
+                        "data": "đang"
+                    },
+                    {
+                        "startTime": 123190,
+                        "endTime": 123730,
+                        "data": "hạnh"
+                    },
+                    {
+                        "startTime": 123730,
+                        "endTime": 124250,
+                        "data": "phúc"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 124250,
+                        "endTime": 124780,
+                        "data": "Với"
+                    },
+                    {
+                        "startTime": 124780,
+                        "endTime": 125310,
+                        "data": "chính"
+                    },
+                    {
+                        "startTime": 125310,
+                        "endTime": 125850,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 125850,
+                        "endTime": 126380,
+                        "data": "ngày"
+                    },
+                    {
+                        "startTime": 126380,
+                        "endTime": 126380,
+                        "data": "hôm"
+                    },
+                    {
+                        "startTime": 126380,
+                        "endTime": 127450,
+                        "data": "nay"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 127450,
+                        "endTime": 127990,
+                        "data": "Có"
+                    },
+                    {
+                        "startTime": 127990,
+                        "endTime": 128510,
+                        "data": "khi"
+                    },
+                    {
+                        "startTime": 128510,
+                        "endTime": 129030,
+                        "data": "bước"
+                    },
+                    {
+                        "startTime": 129030,
+                        "endTime": 129590,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 129590,
+                        "endTime": 130120,
+                        "data": "chung"
+                    },
+                    {
+                        "startTime": 130120,
+                        "endTime": 131160,
+                        "data": "đường"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 131160,
+                        "endTime": 131160,
+                        "data": "Vậy"
+                    },
+                    {
+                        "startTime": 131160,
+                        "endTime": 131690,
+                        "data": "lại"
+                    },
+                    {
+                        "startTime": 131690,
+                        "endTime": 134690,
+                        "data": "hay"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 157140,
+                        "endTime": 157680,
+                        "data": "Cảnh"
+                    },
+                    {
+                        "startTime": 157680,
+                        "endTime": 158210,
+                        "data": "xưa"
+                    },
+                    {
+                        "startTime": 158210,
+                        "endTime": 158720,
+                        "data": "nơi"
+                    },
+                    {
+                        "startTime": 158720,
+                        "endTime": 159270,
+                        "data": "cũ"
+                    },
+                    {
+                        "startTime": 159270,
+                        "endTime": 159800,
+                        "data": "những"
+                    },
+                    {
+                        "startTime": 159800,
+                        "endTime": 159800,
+                        "data": "miền"
+                    },
+                    {
+                        "startTime": 159800,
+                        "endTime": 160350,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 160350,
+                        "endTime": 160860,
+                        "data": "qua"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 160860,
+                        "endTime": 160860,
+                        "data": "Cũng"
+                    },
+                    {
+                        "startTime": 160860,
+                        "endTime": 161420,
+                        "data": "nhiều"
+                    },
+                    {
+                        "startTime": 161420,
+                        "endTime": 161920,
+                        "data": "đổi"
+                    },
+                    {
+                        "startTime": 161920,
+                        "endTime": 163510,
+                        "data": "thay"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 163510,
+                        "endTime": 164050,
+                        "data": "Mộng"
+                    },
+                    {
+                        "startTime": 164050,
+                        "endTime": 164590,
+                        "data": "mơ"
+                    },
+                    {
+                        "startTime": 164590,
+                        "endTime": 165110,
+                        "data": "hoa"
+                    },
+                    {
+                        "startTime": 165110,
+                        "endTime": 165110,
+                        "data": "tuyết"
+                    },
+                    {
+                        "startTime": 165110,
+                        "endTime": 165650,
+                        "data": "khắp"
+                    },
+                    {
+                        "startTime": 165650,
+                        "endTime": 166170,
+                        "data": "trời"
+                    },
+                    {
+                        "startTime": 166170,
+                        "endTime": 166700,
+                        "data": "trắng"
+                    },
+                    {
+                        "startTime": 166700,
+                        "endTime": 166700,
+                        "data": "xóa"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 166700,
+                        "endTime": 167260,
+                        "data": "Đôi"
+                    },
+                    {
+                        "startTime": 167260,
+                        "endTime": 167790,
+                        "data": "tà"
+                    },
+                    {
+                        "startTime": 167790,
+                        "endTime": 168320,
+                        "data": "áo"
+                    },
+                    {
+                        "startTime": 168320,
+                        "endTime": 169890,
+                        "data": "bay"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 169890,
+                        "endTime": 169890,
+                        "data": "Giờ"
+                    },
+                    {
+                        "startTime": 169890,
+                        "endTime": 170430,
+                        "data": "còn"
+                    },
+                    {
+                        "startTime": 170430,
+                        "endTime": 170950,
+                        "data": "bóng"
+                    },
+                    {
+                        "startTime": 170950,
+                        "endTime": 171480,
+                        "data": "dáng"
+                    },
+                    {
+                        "startTime": 171480,
+                        "endTime": 171480,
+                        "data": "hai"
+                    },
+                    {
+                        "startTime": 171480,
+                        "endTime": 172030,
+                        "data": "người"
+                    },
+                    {
+                        "startTime": 172030,
+                        "endTime": 172560,
+                        "data": "an"
+                    },
+                    {
+                        "startTime": 172560,
+                        "endTime": 173090,
+                        "data": "nhiên"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 173090,
+                        "endTime": 173630,
+                        "data": "Sau"
+                    },
+                    {
+                        "startTime": 173630,
+                        "endTime": 173630,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 173630,
+                        "endTime": 174160,
+                        "data": "ít"
+                    },
+                    {
+                        "startTime": 174160,
+                        "endTime": 174690,
+                        "data": "những"
+                    },
+                    {
+                        "startTime": 174690,
+                        "endTime": 175200,
+                        "data": "chênh"
+                    },
+                    {
+                        "startTime": 175200,
+                        "endTime": 175730,
+                        "data": "vênh"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 175730,
+                        "endTime": 176260,
+                        "data": "Mỉm"
+                    },
+                    {
+                        "startTime": 176260,
+                        "endTime": 176790,
+                        "data": "cười"
+                    },
+                    {
+                        "startTime": 176790,
+                        "endTime": 177320,
+                        "data": "với"
+                    },
+                    {
+                        "startTime": 177320,
+                        "endTime": 177320,
+                        "data": "nhau"
+                    },
+                    {
+                        "startTime": 177320,
+                        "endTime": 177870,
+                        "data": "lần"
+                    },
+                    {
+                        "startTime": 177870,
+                        "endTime": 178390,
+                        "data": "đầu"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 178390,
+                        "endTime": 178920,
+                        "data": "Kể"
+                    },
+                    {
+                        "startTime": 178920,
+                        "endTime": 179460,
+                        "data": "từ"
+                    },
+                    {
+                        "startTime": 179460,
+                        "endTime": 180530,
+                        "data": "nỗi"
+                    },
+                    {
+                        "startTime": 180530,
+                        "endTime": 181600,
+                        "data": "đau"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 181600,
+                        "endTime": 181600,
+                        "data": "Tình"
+                    },
+                    {
+                        "startTime": 181600,
+                        "endTime": 182670,
+                        "data": "buồn"
+                    },
+                    {
+                        "startTime": 182670,
+                        "endTime": 183200,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 183200,
+                        "endTime": 183200,
+                        "data": "phải"
+                    },
+                    {
+                        "startTime": 183200,
+                        "endTime": 183730,
+                        "data": "lúc"
+                    },
+                    {
+                        "startTime": 183730,
+                        "endTime": 184260,
+                        "data": "nào"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 184260,
+                        "endTime": 184800,
+                        "data": "Cũng"
+                    },
+                    {
+                        "startTime": 184800,
+                        "endTime": 184800,
+                        "data": "chỉ"
+                    },
+                    {
+                        "startTime": 184800,
+                        "endTime": 185330,
+                        "data": "để"
+                    },
+                    {
+                        "startTime": 185330,
+                        "endTime": 185870,
+                        "data": "quên"
+                    },
+                    {
+                        "startTime": 185870,
+                        "endTime": 188010,
+                        "data": "đi"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 188010,
+                        "endTime": 188010,
+                        "data": "Tình"
+                    },
+                    {
+                        "startTime": 188010,
+                        "endTime": 188520,
+                        "data": "buồn"
+                    },
+                    {
+                        "startTime": 188520,
+                        "endTime": 189060,
+                        "data": "lưu"
+                    },
+                    {
+                        "startTime": 189060,
+                        "endTime": 189610,
+                        "data": "giữ"
+                    },
+                    {
+                        "startTime": 189610,
+                        "endTime": 190110,
+                        "data": "bao"
+                    },
+                    {
+                        "startTime": 190110,
+                        "endTime": 190110,
+                        "data": "nhiêu"
+                    },
+                    {
+                        "startTime": 190110,
+                        "endTime": 190640,
+                        "data": "mộng"
+                    },
+                    {
+                        "startTime": 190640,
+                        "endTime": 191170,
+                        "data": "mơ"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 191170,
+                        "endTime": 191710,
+                        "data": "Lúc"
+                    },
+                    {
+                        "startTime": 191710,
+                        "endTime": 192240,
+                        "data": "xuân"
+                    },
+                    {
+                        "startTime": 192240,
+                        "endTime": 193840,
+                        "data": "thì"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 193840,
+                        "endTime": 193840,
+                        "data": "Tại"
+                    },
+                    {
+                        "startTime": 193840,
+                        "endTime": 194350,
+                        "data": "mưa"
+                    },
+                    {
+                        "startTime": 194350,
+                        "endTime": 194890,
+                        "data": "tại"
+                    },
+                    {
+                        "startTime": 194890,
+                        "endTime": 195430,
+                        "data": "nắng"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 195430,
+                        "endTime": 195980,
+                        "data": "Hay"
+                    },
+                    {
+                        "startTime": 195980,
+                        "endTime": 196490,
+                        "data": "muôn"
+                    },
+                    {
+                        "startTime": 196490,
+                        "endTime": 197010,
+                        "data": "niềm"
+                    },
+                    {
+                        "startTime": 197010,
+                        "endTime": 197010,
+                        "data": "thương"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 197010,
+                        "endTime": 197550,
+                        "data": "Đã"
+                    },
+                    {
+                        "startTime": 197550,
+                        "endTime": 198070,
+                        "data": "vấn"
+                    },
+                    {
+                        "startTime": 198070,
+                        "endTime": 198600,
+                        "data": "vương"
+                    },
+                    {
+                        "startTime": 198600,
+                        "endTime": 199140,
+                        "data": "rồi"
+                    },
+                    {
+                        "startTime": 199140,
+                        "endTime": 199680,
+                        "data": "như"
+                    },
+                    {
+                        "startTime": 199680,
+                        "endTime": 200210,
+                        "data": "sương"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 200210,
+                        "endTime": 200750,
+                        "data": "Một"
+                    },
+                    {
+                        "startTime": 200750,
+                        "endTime": 200750,
+                        "data": "thời"
+                    },
+                    {
+                        "startTime": 200750,
+                        "endTime": 201800,
+                        "data": "mãi"
+                    },
+                    {
+                        "startTime": 201800,
+                        "endTime": 204800,
+                        "data": "xa"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 204990,
+                        "endTime": 205510,
+                        "data": "Để"
+                    },
+                    {
+                        "startTime": 205510,
+                        "endTime": 206060,
+                        "data": "rồi"
+                    },
+                    {
+                        "startTime": 206060,
+                        "endTime": 206580,
+                        "data": "nghĩ"
+                    },
+                    {
+                        "startTime": 206580,
+                        "endTime": 207520,
+                        "data": "đến"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 207520,
+                        "endTime": 208020,
+                        "data": "Ta"
+                    },
+                    {
+                        "startTime": 208020,
+                        "endTime": 208560,
+                        "data": "đau"
+                    },
+                    {
+                        "startTime": 208560,
+                        "endTime": 209080,
+                        "data": "nhẹ"
+                    },
+                    {
+                        "startTime": 209080,
+                        "endTime": 209610,
+                        "data": "tênh"
+                    },
+                    {
+                        "startTime": 209610,
+                        "endTime": 209610,
+                        "data": "giữa"
+                    },
+                    {
+                        "startTime": 209610,
+                        "endTime": 210160,
+                        "data": "trái"
+                    },
+                    {
+                        "startTime": 210160,
+                        "endTime": 211730,
+                        "data": "tim"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 211730,
+                        "endTime": 212310,
+                        "data": "Nụ"
+                    },
+                    {
+                        "startTime": 212310,
+                        "endTime": 212790,
+                        "data": "cười"
+                    },
+                    {
+                        "startTime": 212790,
+                        "endTime": 213330,
+                        "data": "nước"
+                    },
+                    {
+                        "startTime": 213330,
+                        "endTime": 213890,
+                        "data": "mắt"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 213890,
+                        "endTime": 214400,
+                        "data": "Sau"
+                    },
+                    {
+                        "startTime": 214400,
+                        "endTime": 214400,
+                        "data": "những"
+                    },
+                    {
+                        "startTime": 214400,
+                        "endTime": 214960,
+                        "data": "bão"
+                    },
+                    {
+                        "startTime": 214960,
+                        "endTime": 215460,
+                        "data": "giông"
+                    },
+                    {
+                        "startTime": 215460,
+                        "endTime": 216000,
+                        "data": "đã"
+                    },
+                    {
+                        "startTime": 216000,
+                        "endTime": 217050,
+                        "data": "ngủ"
+                    },
+                    {
+                        "startTime": 217050,
+                        "endTime": 218130,
+                        "data": "yên"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 218130,
+                        "endTime": 218660,
+                        "data": "Và"
+                    },
+                    {
+                        "startTime": 218660,
+                        "endTime": 218660,
+                        "data": "nhìn"
+                    },
+                    {
+                        "startTime": 218660,
+                        "endTime": 219200,
+                        "data": "lại"
+                    },
+                    {
+                        "startTime": 219200,
+                        "endTime": 219730,
+                        "data": "xem"
+                    },
+                    {
+                        "startTime": 219730,
+                        "endTime": 220260,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 220260,
+                        "endTime": 220790,
+                        "data": "đang"
+                    },
+                    {
+                        "startTime": 220790,
+                        "endTime": 221330,
+                        "data": "hạnh"
+                    },
+                    {
+                        "startTime": 221330,
+                        "endTime": 221700,
+                        "data": "phúc"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 221700,
+                        "endTime": 222230,
+                        "data": "Với"
+                    },
+                    {
+                        "startTime": 222230,
+                        "endTime": 222230,
+                        "data": "chính"
+                    },
+                    {
+                        "startTime": 222230,
+                        "endTime": 222780,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 222780,
+                        "endTime": 223300,
+                        "data": "ngày"
+                    },
+                    {
+                        "startTime": 223300,
+                        "endTime": 223810,
+                        "data": "hôm"
+                    },
+                    {
+                        "startTime": 223810,
+                        "endTime": 224880,
+                        "data": "nay"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 224880,
+                        "endTime": 225410,
+                        "data": "Có"
+                    },
+                    {
+                        "startTime": 225410,
+                        "endTime": 225940,
+                        "data": "khi"
+                    },
+                    {
+                        "startTime": 225940,
+                        "endTime": 226470,
+                        "data": "bước"
+                    },
+                    {
+                        "startTime": 226470,
+                        "endTime": 226470,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 226470,
+                        "endTime": 226990,
+                        "data": "chung"
+                    },
+                    {
+                        "startTime": 226990,
+                        "endTime": 228060,
+                        "data": "đường"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 228060,
+                        "endTime": 228060,
+                        "data": "Vậy"
+                    },
+                    {
+                        "startTime": 228060,
+                        "endTime": 228600,
+                        "data": "lại"
+                    },
+                    {
+                        "startTime": 228600,
+                        "endTime": 231600,
+                        "data": "hay"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 238710,
+                        "endTime": 239230,
+                        "data": "Tình"
+                    },
+                    {
+                        "startTime": 239230,
+                        "endTime": 240310,
+                        "data": "buồn"
+                    },
+                    {
+                        "startTime": 240310,
+                        "endTime": 240840,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 240840,
+                        "endTime": 240840,
+                        "data": "phải"
+                    },
+                    {
+                        "startTime": 240840,
+                        "endTime": 241370,
+                        "data": "lúc"
+                    },
+                    {
+                        "startTime": 241370,
+                        "endTime": 241880,
+                        "data": "nào"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 241880,
+                        "endTime": 242420,
+                        "data": "Cũng"
+                    },
+                    {
+                        "startTime": 242420,
+                        "endTime": 242420,
+                        "data": "chỉ"
+                    },
+                    {
+                        "startTime": 242420,
+                        "endTime": 242950,
+                        "data": "để"
+                    },
+                    {
+                        "startTime": 242950,
+                        "endTime": 243480,
+                        "data": "quên"
+                    },
+                    {
+                        "startTime": 243480,
+                        "endTime": 245620,
+                        "data": "đi"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 245620,
+                        "endTime": 246140,
+                        "data": "Tình"
+                    },
+                    {
+                        "startTime": 246140,
+                        "endTime": 246140,
+                        "data": "buồn"
+                    },
+                    {
+                        "startTime": 246140,
+                        "endTime": 246690,
+                        "data": "lưu"
+                    },
+                    {
+                        "startTime": 246690,
+                        "endTime": 247190,
+                        "data": "giữ"
+                    },
+                    {
+                        "startTime": 247190,
+                        "endTime": 247730,
+                        "data": "bao"
+                    },
+                    {
+                        "startTime": 247730,
+                        "endTime": 248280,
+                        "data": "nhiêu"
+                    },
+                    {
+                        "startTime": 248280,
+                        "endTime": 248280,
+                        "data": "mộng"
+                    },
+                    {
+                        "startTime": 248280,
+                        "endTime": 248800,
+                        "data": "mơ"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 248800,
+                        "endTime": 249320,
+                        "data": "Lúc"
+                    },
+                    {
+                        "startTime": 249320,
+                        "endTime": 249860,
+                        "data": "xuân"
+                    },
+                    {
+                        "startTime": 249860,
+                        "endTime": 251440,
+                        "data": "thì"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 251440,
+                        "endTime": 251990,
+                        "data": "Tại"
+                    },
+                    {
+                        "startTime": 251990,
+                        "endTime": 252520,
+                        "data": "mưa"
+                    },
+                    {
+                        "startTime": 252520,
+                        "endTime": 253050,
+                        "data": "tại"
+                    },
+                    {
+                        "startTime": 253050,
+                        "endTime": 253050,
+                        "data": "nắng"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 253050,
+                        "endTime": 253570,
+                        "data": "Hay"
+                    },
+                    {
+                        "startTime": 253570,
+                        "endTime": 254100,
+                        "data": "muôn"
+                    },
+                    {
+                        "startTime": 254100,
+                        "endTime": 254660,
+                        "data": "niềm"
+                    },
+                    {
+                        "startTime": 254660,
+                        "endTime": 255190,
+                        "data": "thương"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 255190,
+                        "endTime": 255730,
+                        "data": "Đã"
+                    },
+                    {
+                        "startTime": 255730,
+                        "endTime": 256220,
+                        "data": "vấn"
+                    },
+                    {
+                        "startTime": 256220,
+                        "endTime": 256220,
+                        "data": "vương"
+                    },
+                    {
+                        "startTime": 256220,
+                        "endTime": 256760,
+                        "data": "rồi"
+                    },
+                    {
+                        "startTime": 256760,
+                        "endTime": 257290,
+                        "data": "như"
+                    },
+                    {
+                        "startTime": 257290,
+                        "endTime": 257820,
+                        "data": "sương"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 257820,
+                        "endTime": 258340,
+                        "data": "Một"
+                    },
+                    {
+                        "startTime": 258340,
+                        "endTime": 258890,
+                        "data": "hôm"
+                    },
+                    {
+                        "startTime": 258890,
+                        "endTime": 259430,
+                        "data": "mãi"
+                    },
+                    {
+                        "startTime": 259430,
+                        "endTime": 262430,
+                        "data": "xa"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 263490,
+                        "endTime": 264030,
+                        "data": "Để"
+                    },
+                    {
+                        "startTime": 264030,
+                        "endTime": 264570,
+                        "data": "rồi"
+                    },
+                    {
+                        "startTime": 264570,
+                        "endTime": 265090,
+                        "data": "nghĩ"
+                    },
+                    {
+                        "startTime": 265090,
+                        "endTime": 265630,
+                        "data": "đến"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 265630,
+                        "endTime": 266160,
+                        "data": "Ta"
+                    },
+                    {
+                        "startTime": 266160,
+                        "endTime": 266160,
+                        "data": "đau"
+                    },
+                    {
+                        "startTime": 266160,
+                        "endTime": 266700,
+                        "data": "nhẹ"
+                    },
+                    {
+                        "startTime": 266700,
+                        "endTime": 267210,
+                        "data": "tênh"
+                    },
+                    {
+                        "startTime": 267210,
+                        "endTime": 267210,
+                        "data": "giữa"
+                    },
+                    {
+                        "startTime": 267210,
+                        "endTime": 268300,
+                        "data": "trái"
+                    },
+                    {
+                        "startTime": 268300,
+                        "endTime": 270260,
+                        "data": "tim"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 270260,
+                        "endTime": 270260,
+                        "data": "Nụ"
+                    },
+                    {
+                        "startTime": 270260,
+                        "endTime": 270800,
+                        "data": "cười"
+                    },
+                    {
+                        "startTime": 270800,
+                        "endTime": 271330,
+                        "data": "nước"
+                    },
+                    {
+                        "startTime": 271330,
+                        "endTime": 271860,
+                        "data": "mắt"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 271860,
+                        "endTime": 271860,
+                        "data": "Sau"
+                    },
+                    {
+                        "startTime": 271860,
+                        "endTime": 272400,
+                        "data": "những"
+                    },
+                    {
+                        "startTime": 272400,
+                        "endTime": 272930,
+                        "data": "bão"
+                    },
+                    {
+                        "startTime": 272930,
+                        "endTime": 273450,
+                        "data": "giông"
+                    },
+                    {
+                        "startTime": 273450,
+                        "endTime": 273990,
+                        "data": "đã"
+                    },
+                    {
+                        "startTime": 273990,
+                        "endTime": 275040,
+                        "data": "ngủ"
+                    },
+                    {
+                        "startTime": 275040,
+                        "endTime": 276130,
+                        "data": "yên"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 276130,
+                        "endTime": 276650,
+                        "data": "Và"
+                    },
+                    {
+                        "startTime": 276650,
+                        "endTime": 276650,
+                        "data": "nhìn"
+                    },
+                    {
+                        "startTime": 276650,
+                        "endTime": 277170,
+                        "data": "lại"
+                    },
+                    {
+                        "startTime": 277170,
+                        "endTime": 277700,
+                        "data": "xem"
+                    },
+                    {
+                        "startTime": 277700,
+                        "endTime": 278230,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 278230,
+                        "endTime": 278230,
+                        "data": "đang"
+                    },
+                    {
+                        "startTime": 278230,
+                        "endTime": 278770,
+                        "data": "hạnh"
+                    },
+                    {
+                        "startTime": 278770,
+                        "endTime": 279140,
+                        "data": "phúc"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 279140,
+                        "endTime": 279670,
+                        "data": "Với"
+                    },
+                    {
+                        "startTime": 279670,
+                        "endTime": 280200,
+                        "data": "chính"
+                    },
+                    {
+                        "startTime": 280200,
+                        "endTime": 280730,
+                        "data": "ta"
+                    },
+                    {
+                        "startTime": 280730,
+                        "endTime": 280730,
+                        "data": "ngày"
+                    },
+                    {
+                        "startTime": 280730,
+                        "endTime": 281290,
+                        "data": "hôm"
+                    },
+                    {
+                        "startTime": 281290,
+                        "endTime": 282880,
+                        "data": "nay"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 282880,
+                        "endTime": 283410,
+                        "data": "Có"
+                    },
+                    {
+                        "startTime": 283410,
+                        "endTime": 283410,
+                        "data": "khi"
+                    },
+                    {
+                        "startTime": 283410,
+                        "endTime": 283940,
+                        "data": "bước"
+                    },
+                    {
+                        "startTime": 283940,
+                        "endTime": 284470,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 284470,
+                        "endTime": 285010,
+                        "data": "chung"
+                    },
+                    {
+                        "startTime": 285010,
+                        "endTime": 285990,
+                        "data": "đường"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 285990,
+                        "endTime": 286520,
+                        "data": "Có"
+                    },
+                    {
+                        "startTime": 286520,
+                        "endTime": 287070,
+                        "data": "khi"
+                    },
+                    {
+                        "startTime": 287070,
+                        "endTime": 287070,
+                        "data": "mất"
+                    },
+                    {
+                        "startTime": 287070,
+                        "endTime": 289170,
+                        "data": "nhau"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 289170,
+                        "endTime": 289700,
+                        "data": "Có"
+                    },
+                    {
+                        "startTime": 289700,
+                        "endTime": 290230,
+                        "data": "khi"
+                    },
+                    {
+                        "startTime": 290230,
+                        "endTime": 290230,
+                        "data": "bước"
+                    },
+                    {
+                        "startTime": 290230,
+                        "endTime": 290760,
+                        "data": "không"
+                    },
+                    {
+                        "startTime": 290760,
+                        "endTime": 291300,
+                        "data": "chung"
+                    },
+                    {
+                        "startTime": 291300,
+                        "endTime": 294300,
+                        "data": "đường"
+                    }
+                ]
+            },
+            {
+                "words": [
+                    {
+                        "startTime": 295010,
+                        "endTime": 295540,
+                        "data": "Vậy"
+                    },
+                    {
+                        "startTime": 295540,
+                        "endTime": 296610,
+                        "data": "lại"
+                    },
+                    {
+                        "startTime": 296610,
+                        "endTime": 297610,
+                        "data": "hay"
+                    }
+                ]
+            }
+        ],
+        "file": "https://static-zmp3.zmdcdn.me/lyrics/6/3/1/a/631a0f56b0a656f492ca4753b5b77be8.lrc",
+        "defaultIBGUrls": [
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/0/b/1/2/0b12757c0389f34d8649adb0bc1b0455.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/1/3/c/f/13cfbc4b06d4783056ac114510b9b768.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/0/3/6/4/0364e9b17c9bd9a460b3ccfecfa0a84e.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/7/7/7/b/777b993744b55e4fe016a4f9a529c007.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/7/f/5/0/7f50e21f7ad21098a2584647f41c2847.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/d/3/6/0/d360b353e79ea5b0a5935b12aa091cb9.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/8/3/1/5/8315e3d2e38b83dc5619b9533c99261f.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/8/a/1/4/8a142a0347a7982a1426fc2fda34b791.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/c/d/a/6cda276b90449bbe3f09ad3517d417af.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/a/e/d/a/aeda1e775b76611737402bd1d3b76af1.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/5/b/4/c/5b4c9fb683ccd4b4993ccc7c3030dc66.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/b/9/4/1/b94119fd23714b18898bf8c889dc37ad.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/d/e/a/6dea691227b202cf781fc63489bf4012.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/b/a/3/0/ba30e62373af197e1b7d457ab6c7de84.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/9/3/4/4/93440bf5bd496c22c1c014a7415f58d2.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/5/5/5/6/5556408bdb1e763a4e1e4e309cd14f1b.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/d/4/f/6d4f735ebf396d796ce8e6467d70d072.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/7/0/d/6/70d67f66a08d41eb29d8513c2dfc0bd3.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/d/9/9/9/d9990064abed0ec945ab851bb06c3ecf.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/9/e/0/1/9e01c14ca8ec904d1e095d825edf77f6.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/7/f/f/1/7ff178bc350b970d17c45681a777aa6c.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/8/b/4/4/8b44745757e48b87cffb8995ebaa40d0.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/8/0/1/e/801eda397527960b90d7709338c97d5d.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/5/1/a/8/51a8fa80d42896e02b1ac918f461801e.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/1/5/2/a/152a56fd1ec7385994d3b045deda70da.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/0/8/0/6/08063bebc2fe1bb824f79fa948a3497f.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/9/c/0/c/9c0cc2fe895aa8c6ba88241f43f5a784.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/3/b/d/63bda9101dd06125fa0746b112ea2cab.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/3/b/d/63bda9101dd06125fa0746b112ea2cab.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/c/6/1/5/c615ba6dbe42593b37c1c7bef41dc894.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/0/0/2/2/002271599516a528339fa923c34b32e7.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/3/8/d/638d0073cd03e9ecaada1c561235e3e6.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/c/0/d/7/c0d7d767f14cfddcde7c9a14f90c19fc.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/a/3/7/f/a37fdb30e45b5d7537e5b6839b8de3f9.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/4/1/8/d/418d4d7b3b4505c7fd3917d23ceb86da.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/e/c/0/a/ec0a8df81652305566b0f1ad35d8d434.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/d/a/1/6da1fd865c215c0144d3f30d656d1304.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/6/c/f/c/6cfcf547f2da2e503afd206cbf1cd369.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/0/f/3/c/0f3cafbf2bf077667be975535b14e901.jpg",
+            "https://photo-resize-zmp3.zmdcdn.me/w1920_r3x2_jpeg/cover/7/3/a/2/73a2c58cf8ed6ad654824d654148e6bf.jpg"
+        ],
+        "BGMode": 0
+    },
+    "timestamp": 1775033667169
+}
